@@ -3,6 +3,17 @@
   "name": "X Image Original Sizer",
   "version": "0.1.0",
   "description": "Rewrite X image previews so that saving uses original-resolution media.",
+  "author": "kikuchy",
+  "homepage_url": "https://github.com/kikuchy/x-img-orig-sizer",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "x-img-orig-sizer@kikuchy.net"
+    }
+  },
   "content_scripts": [
     {
       "matches": [
