@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "X Image Original Sizer",
+  "version": "0.1.0",
+  "description": "Rewrite X image previews so that saving uses original-resolution media.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*"
+      ],
+      "js": ["src/content-script.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
